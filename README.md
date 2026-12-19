@@ -6,11 +6,11 @@ Aplicación web progresiva (PWA) en HTML, CSS y JavaScript para registrar las ac
 
 ## Funcionalidades
 
-- Registro de actividades con nombre, fecha, hora de inicio y fin o duración en minutos, categoría (Estudio, Trabajo, Salud, Ocio, Hogar, Familia u Otra), notas y estado (completada o pendiente).
-- Historial de actividades con filtros por fecha, categoría y estado.
-- Métricas de tiempo: total registrado, promedio diario, racha de días con registro y categoría con más tiempo.
-- Recordatorios con hora, días de la semana y repetición (sin repetir, diario, semanal o mensual), con aviso mediante notificaciones del navegador.
-- Exportación de respaldos en formato CSV y JSON, importación de un respaldo JSON y opción para borrar todos los datos.
+- Registro rápido de actividades con categoría, duración opcional en minutos y nota; la fecha y la hora se guardan automáticamente. Incluye acceso a actividades frecuentes y un resumen de lo registrado hoy.
+- Historial con búsqueda por texto y filtro por rango de fechas, con exportación a CSV.
+- Métricas para los últimos 7, 30 o 90 días, o todo el historial: actividad más frecuente, categoría principal, tiempo registrado, actividad destacada, número de registros y gráficas por día y por categoría.
+- Recordatorios configurables por intervalo en minutos, horario y días (todos los días, de lunes a viernes o fines de semana), con aviso emergente mientras la página está abierta.
+- Respaldo de datos: descarga en JSON, importación de un respaldo JSON y opción para borrar el historial.
 - Uso sin conexión después de la primera carga, gracias al service worker, y posibilidad de instalarla como PWA.
 
 ## Tecnologías
@@ -18,8 +18,7 @@ Aplicación web progresiva (PWA) en HTML, CSS y JavaScript para registrar las ac
 - HTML, CSS y JavaScript sin frameworks (`index.html`).
 - `manifest.json` para la instalación como PWA.
 - `service-worker.js` para el funcionamiento sin conexión (offline-first).
-- `localStorage` para guardar actividades y recordatorios en el dispositivo.
-- API de notificaciones del navegador para los recordatorios.
+- `localStorage` para guardar actividades y la configuración de recordatorios en el dispositivo.
 
 ## Cómo ejecutarlo
 
@@ -41,4 +40,4 @@ Según el archivo `LEEME.txt` del repositorio: se suben a la raíz `index.html`,
 
 ## Datos y privacidad
 
-Las actividades y los recordatorios se guardan solo en el navegador del dispositivo (`localStorage`); no se envían a ningún servidor. Para conservar una copia, usa la exportación CSV/JSON de la propia app.
+Las actividades y la configuración se guardan solo en el navegador del dispositivo (`localStorage`); no se envían a ningún servidor. Para conservar una copia, usa la exportación CSV/JSON de la propia app.
